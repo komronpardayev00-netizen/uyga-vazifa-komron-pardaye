@@ -1,0 +1,1 @@
+# uyga-vazifa-komron-pardaye
